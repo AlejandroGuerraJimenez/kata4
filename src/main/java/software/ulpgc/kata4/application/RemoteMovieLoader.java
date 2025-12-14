@@ -1,7 +1,7 @@
 package software.ulpgc.kata4.application;
 
-import software.ulpgc.kata4.Model.Movie;
-import software.ulpgc.kata4.io.MovieLoader;
+import software.ulpgc.kata4.architecture.Model.Movie;
+import software.ulpgc.kata4.architecture.io.Store;
 
 import java.io.*;
 import java.net.URL;
@@ -10,7 +10,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.zip.GZIPInputStream;
 
-public class RemoteMovieLoader implements MovieLoader {
+public class RemoteMovieLoader implements Store {
     private static final String remoteUrl = "https://datasets.imdbws.com/title.basics.tsv.gz";
     private static final int bufferSize = 65536;
 

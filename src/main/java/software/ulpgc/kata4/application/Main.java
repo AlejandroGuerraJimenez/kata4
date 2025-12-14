@@ -1,8 +1,8 @@
 package software.ulpgc.kata4.application;
 
-import software.ulpgc.kata4.Model.Movie;
-import software.ulpgc.kata4.viewmodel.Histogram;
-import software.ulpgc.kata4.viewmodel.HistogramBuilder;
+import software.ulpgc.kata4.architecture.Model.Movie;
+import software.ulpgc.kata4.architecture.viewmodel.Histogram;
+import software.ulpgc.kata4.architecture.viewmodel.HistogramBuilder;
 
 import java.util.List;
 
