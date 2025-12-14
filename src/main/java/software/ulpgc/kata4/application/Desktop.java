@@ -20,6 +20,10 @@ public class Desktop extends JFrame {
         this.setLocationRelativeTo(null);
     }
 
+    public static Desktop create() {
+        return new Desktop();
+    }
+
     public Desktop display(Histogram histogram){
         this.getContentPane().add(chartPanelWith(histogram));
         return this;
